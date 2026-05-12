@@ -27,7 +27,7 @@ DOCS_DIR := docs
 
 help: ## Show this help message
 	@echo "$(BLUE)═══════════════════════════════════════════════════════════════$(NC)"
-	@echo "$(GREEN)  VitalSync AI - Intelligent Triage Assistant$(NC)"
+	@echo "$(GREEN)  HealthBridge AI - Intelligent Triage Assistant$(NC)"
 	@echo "$(BLUE)═══════════════════════════════════════════════════════════════$(NC)"
 	@echo ""
 	@echo "$(YELLOW)Available targets:$(NC)"
@@ -35,8 +35,8 @@ help: ## Show this help message
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | sort | awk 'BEGIN {FS = ":.*?## "}; {printf "  $(GREEN)%-20s$(NC) %s\n", $$1, $$2}'
 	@echo ""
 	@echo "$(BLUE)═══════════════════════════════════════════════════════════════$(NC)"
-	@echo "$(YELLOW)Author:$(NC) Kunal Shaw"
-	@echo "$(YELLOW)Website:$(NC) https://github.com/KUNALSHAWW"
+	@echo "$(YELLOW)Author:$(NC) Smaran Reddy"
+	@echo "$(YELLOW)Website:$(NC) https://github.com/SMARANREDDY"
 	@echo "$(BLUE)═══════════════════════════════════════════════════════════════$(NC)"
 
 install: ## Install production dependencies using uv
@@ -120,13 +120,13 @@ test-watch: ## Run tests in watch mode
 	@echo "$(BLUE)Running tests in watch mode...$(NC)"
 	$(PYTEST) $(TEST_DIR) -v --maxfail=1 --ff -x
 
-run-chatbot: ## Run the VitalSync AI triage application
-	@echo "$(BLUE)Starting VitalSync AI...$(NC)"
+run-chatbot: ## Run the HealthBridge AI triage application
+	@echo "$(BLUE)Starting HealthBridge AI...$(NC)"
 	$(PYTHON) 5-HuggingFace/app.py
-	@echo "$(GREEN)✓ VitalSync started$(NC)"
+	@echo "$(GREEN)✓ HealthBridge started$(NC)"
 
-run-interviewer: ## Run the VitalSync interviewer application
-	@echo "$(BLUE)Starting VitalSync Interviewer...$(NC)"
+run-interviewer: ## Run the HealthBridge interviewer application
+	@echo "$(BLUE)Starting HealthBridge Interviewer...$(NC)"
 	$(PYTHON) 8-Interviewer/hf/app.py
 	@echo "$(GREEN)✓ Interviewer started$(NC)"
 
@@ -206,20 +206,20 @@ deploy-check: ## Check if ready for deployment
 
 version: ## Show version information
 	@echo "$(BLUE)Version Information$(NC)"
-	@echo "$(YELLOW)Project:$(NC) VitalSync AI"
+	@echo "$(YELLOW)Project:$(NC) HealthBridge AI"
 	@echo "$(YELLOW)Version:$(NC) 1.0.0"
-	@echo "$(YELLOW)Author:$(NC) Kunal Shaw"
-	@echo "$(YELLOW)Website:$(NC) https://github.com/KUNALSHAWW"
+	@echo "$(YELLOW)Author:$(NC) Smaran Reddy"
+	@echo "$(YELLOW)Website:$(NC) https://github.com/SMARANREDDY"
 
 info: ## Show project information
 	@echo "$(BLUE)═══════════════════════════════════════════════════════════════$(NC)"
-	@echo "$(GREEN)  VitalSync AI - Project Information$(NC)"
+	@echo "$(GREEN)  HealthBridge AI - Project Information$(NC)"
 	@echo "$(BLUE)═══════════════════════════════════════════════════════════════$(NC)"
 	@echo ""
-	@echo "$(YELLOW)Project Name:$(NC)    VitalSync AI"
+	@echo "$(YELLOW)Project Name:$(NC)    HealthBridge AI"
 	@echo "$(YELLOW)Version:$(NC)        1.0.0"
-	@echo "$(YELLOW)Author:$(NC)         Kunal Shaw"
-	@echo "$(YELLOW)Website:$(NC)        https://github.com/KUNALSHAWW"
+	@echo "$(YELLOW)Author:$(NC)         Smaran Reddy"
+	@echo "$(YELLOW)Website:$(NC)        https://github.com/SMARANREDDY"
 	@echo "$(YELLOW)License:$(NC)        Apache 2.0"
 	@echo "$(YELLOW)Description:$(NC)    Intelligent Triage Assistant - Bridging the gap between symptoms and care"
 	@echo ""

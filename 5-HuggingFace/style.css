@@ -1,5 +1,5 @@
-/* VitalSync AI - Intelligent Triage Assistant Styles */
-/* Developed by Kunal Shaw */
+/* HealthBridge AI - Intelligent Triage Assistant Styles */
+/* Developed by Smaran Reddy */
 
 /* General Container Styles */
 .gradio-container {
@@ -16,7 +16,7 @@
     overflow-y: auto; /* Allow scrolling for content */
 }
 
-/* Button Styles - VitalSync Teal Theme */
+/* Button Styles - HealthBridge Teal Theme */
 .gr-button {
     color: white;
     background: linear-gradient(135deg, #20B2AA 0%, #008B8B 100%); /* Teal gradient */
@@ -75,7 +75,7 @@
     box-shadow: 0px 4px 15px rgba(32, 178, 170, 0.3);
 }
 
-/* Output box styles - VitalSync themed */
+/* Output box styles - HealthBridge themed */
 .gradio-textbox {
     background-color: rgba(22, 33, 62, 0.9);
     color: #E0E0E0;
@@ -119,7 +119,7 @@ a:hover {
     border-radius: 10px;
 }
 
-/* Custom scrollbar for VitalSync */
+/* Custom scrollbar for HealthBridge */
 ::-webkit-scrollbar {
     width: 8px;
 }

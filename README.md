@@ -1,8 +1,8 @@
-# 🏥 VitalSync AI: Intelligent Triage Assistant
+# 🏥 HealthBridge AI: Intelligent Triage Assistant
 
 <div align="center">
 
-![VitalSync AI](assets/images/posts/README/im-778762.png)
+![HealthBridge AI](assets/images/posts/README/im-778762.png)
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python Version](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/downloads/)
@@ -19,15 +19,15 @@
 
 ## About
 
-**VitalSync AI** is an intelligent triage assistant that transforms how users understand and assess their medical symptoms. Built with advanced **LLM technologies**, **Retrieval Augmented Generation (RAG)**, and integrated **safety features**, VitalSync bridges the gap between symptom experience and professional medical care.
+**HealthBridge AI** is an intelligent triage assistant that transforms how users understand and assess their medical symptoms. Built with advanced **LLM technologies**, **Retrieval Augmented Generation (RAG)**, and integrated **safety features**, HealthBridge bridges the gap between symptom experience and professional medical care.
 
-Unlike traditional chatbots, VitalSync AI includes:
+Unlike traditional chatbots, HealthBridge AI includes:
 - **🚨 Emergency Triage Layer** - Automatically detects critical situations and provides immediate emergency guidance
 - **📄 Consultation Reports** - Generate downloadable PDF reports for your healthcare provider
 - **🎯 Smart Symptom Analysis** - Context-aware responses using medical knowledge retrieval
 - **🛡️ Safety-First Design** - Built-in disclaimers and professional medical advice recommendations
 
-> **Important Disclaimer:** VitalSync AI is for informational purposes only and does not replace professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare provider for medical concerns. In case of emergency, call your local emergency services immediately.
+> **Important Disclaimer:** HealthBridge AI is for informational purposes only and does not replace professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare provider for medical concerns. In case of emergency, call your local emergency services immediately.
 
 ### Release Information
 
@@ -39,7 +39,7 @@ Unlike traditional chatbots, VitalSync AI includes:
 
 ## Features
 
-### 🚀 New VitalSync AI Features (v1.0.0)
+### 🚀 New HealthBridge AI Features (v1.0.0)
 
 - **🚨 Emergency Triage Layer**: 
   - Real-time detection of emergency keywords (heart attack, stroke, suicide ideation, etc.)
@@ -64,7 +64,7 @@ Unlike traditional chatbots, VitalSync AI includes:
 - **Multi-Model Support**: Integration with advanced foundation models:
   - Meta Llama 3 fine-tuned for medical applications
   - Mixtral-8x7B for complex reasoning
-  - Custom medical LLM wrapper for VitalSync responses
+  - Custom medical LLM wrapper for HealthBridge responses
 
 - **RAG-Powered Responses**: Retrieval Augmented Generation for accurate, context-aware medical information from curated medical knowledge base
 
@@ -97,8 +97,8 @@ Unlike traditional chatbots, VitalSync AI includes:
 pip install uv
 
 # Clone the repository
-git clone https://github.com/KUNALSHAWW/VitalSync-AI.git
-cd VitalSync-AI
+git clone https://github.com/SMARANREDDY/HealthBridge-AI.git
+cd HealthBridge-AI
 
 # Install dependencies
 make install
@@ -114,8 +114,8 @@ make install-gpu
 
 ```bash
 # Clone the repository
-git clone https://github.com/KUNALSHAWW/VitalSync-AI.git
-cd VitalSync-AI
+git clone https://github.com/SMARANREDDY/HealthBridge-AI.git
+cd HealthBridge-AI
 
 # Create virtual environment
 python -m venv venv
@@ -148,7 +148,7 @@ SYSTEM_MESSAGE=You are a helpful medical assistant.
 
 ## Usage
 
-### Running VitalSync AI
+### Running HealthBridge AI
 
 ```bash
 # Using Makefile
@@ -158,7 +158,7 @@ make run-chatbot
 python 5-HuggingFace/app.py
 ```
 
-The application will launch at `http://localhost:7860` with the VitalSync AI interface.
+The application will launch at `http://localhost:7860` with the HealthBridge AI interface.
 
 ### Key Features in Action
 
@@ -234,19 +234,19 @@ Currently there are two base models that were pretrained with ai-medical-chatbot
 ## Meta Llama 3
 This repository provides a fine-tuned version of the powerful Llama3 8B model, specifically designed to answer medical questions in an informative way. It leverages the rich knowledge contained in the AI Medical Chatbot dataset.
 
-[Medical-Llama3-8B](https://huggingface.co/KunalShaw/Medical-Llama3-8B)
+[Medical-Llama3-8B](https://huggingface.co/SmaranReddy/Medical-Llama3-8B)
 
 The latest version of the Medical Llama 2 v2 with an improved Chatbot Interface in Google Colab
 
 
-[Medical-Llama3-v2](https://huggingface.co/KunalShaw/Medical-Llama3-v2)
+[Medical-Llama3-v2](https://huggingface.co/SmaranReddy/Medical-Llama3-v2)
 
 
 
 ## Mixtral-7B
 Fine-tuned Mixtral model for answering medical assistance questions. This model is a novel version of mistralai/Mistral-7B-Instruct-v0.2, adapted to a subset of 2.0k records from the AI Medical Chatbot dataset, which contains 250k records . The purpose of this model is to provide a ready chatbot to answer questions related to medical assistance.
 
-[Medical-Mixtral-7B-v2k](https://huggingface.co/KunalShaw/Medical-Mixtral-7B-v2k)
+[Medical-Mixtral-7B-v2k](https://huggingface.co/SmaranReddy/Medical-Mixtral-7B-v2k)
 
 
 > Let us use the best technologies in the world to help us. 
@@ -254,7 +254,7 @@ Fine-tuned Mixtral model for answering medical assistance questions. This model 
 
 
 ## Medical Interviewer
-[![](assets/2024-09-08-19-33-56.png)](https://huggingface.co/spaces/KunalShaw/VitalSync-AI)
+[![](assets/2024-09-08-19-33-56.png)](https://huggingface.co/spaces/SmaranReddy/HealthBridge-AI)
 
 Chatbot that perform medical interview
 
@@ -267,7 +267,7 @@ For more details visit [this](./8-Interviewer/README.md)
 This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
 
 ```
-Copyright 2025 Kunal Shaw
+Copyright 2025 Smaran Reddy
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
@@ -286,11 +286,11 @@ limitations under the License.
 
 ## Author
 
-**Kunal Shaw**
+**Smaran Reddy**
 
 - 📧 Email: kunalshawkol16@gmail.com
-- 💼 GitHub: [KUNALSHAWW](https://github.com/KUNALSHAWW)
-- 🤗 Hugging Face: [KunalShaw](https://huggingface.co/KunalShaw)
+- 💼 GitHub: [SMARANREDDY](https://github.com/SMARANREDDY)
+- 🤗 Hugging Face: [SmaranReddy](https://huggingface.co/SmaranReddy)
 
 ---
 
@@ -306,9 +306,9 @@ limitations under the License.
 
 <div align="center">
 
-**Made with ❤️ by [Kunal Shaw](https://github.com/KUNALSHAWW)**
+**Made with ❤️ by [Smaran Reddy](https://github.com/SMARANREDDY)**
 
-[⬆ Back to Top](#-vitalsync-ai-intelligent-triage-assistant)
+[⬆ Back to Top](#-healthbridge-ai-intelligent-triage-assistant)
 
 </div>
 

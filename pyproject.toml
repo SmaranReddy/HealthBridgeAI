@@ -1,18 +1,18 @@
 [project]
-name = "vitalsync-ai"
+name = "healthbridge-ai"
 version = "1.0.0"
-description = "VitalSync AI: Intelligent Triage Assistant - Bridging the gap between symptoms and care. A professional medical pre-screening and triage system powered by advanced LLM technologies."
+description = "HealthBridge AI: Intelligent Triage Assistant - Bridging the gap between symptoms and care. A professional medical pre-screening and triage system powered by advanced LLM technologies."
 readme = "README.md"
 requires-python = ">=3.9,<3.13"
 license = { text = "Apache-2.0" }
 authors = [
-    { name = "Kunal Shaw", email = "cs23b1039@iiitr.ac.in" }
+    { name = "Smaran Reddy", email = "cs23b1039@iiitr.ac.in" }
 ]
 maintainers = [
-    { name = "Kunal Shaw", email = "cs23b1039@iiitr.ac.in" }
+    { name = "Smaran Reddy", email = "cs23b1039@iiitr.ac.in" }
 ]
 keywords = [
-    "vitalsync",
+    "healthbridge",
     "medical-triage",
     "ai-healthcare",
     "symptom-checker",
@@ -131,19 +131,19 @@ gpu = [
 ]
 
 all = [
-    "ai-medical-chatbot[dev,gpu]",
+    "healthbridge-ai[dev,gpu]",
 ]
 
 [project.urls]
-Homepage = "https://github.com/KUNALSHAWW"
-Documentation = "https://github.com/KUNALSHAWW/vitalsync-ai"
-Repository = "https://github.com/KUNALSHAWW/vitalsync-ai"
-"Bug Tracker" = "https://github.com/KUNALSHAWW/vitalsync-ai/issues"
-Changelog = "https://github.com/KUNALSHAWW/vitalsync-ai/releases"
+Homepage = "https://github.com/SMARANREDDY"
+Documentation = "https://github.com/SMARANREDDY/healthbridge-ai"
+Repository = "https://github.com/SMARANREDDY/healthbridge-ai"
+"Bug Tracker" = "https://github.com/SMARANREDDY/healthbridge-ai/issues"
+Changelog = "https://github.com/SMARANREDDY/healthbridge-ai/releases"
 
 [project.scripts]
-vitalsync = "src.vitalsync.cli:main"
-vitalsync-triage = "src.vitalsync_triage.cli:main"
+healthbridge = "src.healthbridge.cli:main"
+healthbridge-triage = "src.healthbridge_triage.cli:main"
 
 [build-system]
 requires = ["hatchling>=1.21.0"]
