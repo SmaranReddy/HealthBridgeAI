@@ -288,7 +288,7 @@ limitations under the License.
 
 **Smaran Reddy**
 
-- 📧 Email: kunalshawkol16@gmail.com
+- 📧 Email: smaranreddy007@gmail.com
 - 💼 GitHub: [SMARANREDDY](https://github.com/SMARANREDDY)
 - 🤗 Hugging Face: [SmaranReddy](https://huggingface.co/SmaranReddy)
 
